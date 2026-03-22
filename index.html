@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>VitaHabit</title>
+    <meta
+      name="description"
+      content="Transforma tu vida con muestra ap de habitos saludables. Registra tus rutinas sigue tu 
+      progreso diaio y alcanza tus metas de binestar fácilmente."
+    />
+
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Metnover" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="./public/icons/favicon.png" type="image/png" />
+
+    <!--Fuentes-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="./src/assets/healthy-habits-app/css/main.css"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <nav class="menuBar">
+        <div class="logoDasboard">
+          <img src="./public/icons/favicon.png" alt="logo de la App" />
+          <h2>Vita<strong id="colorLogo2">Habit</strong></h2>
+        </div>
+        <ul class="opcionesNav">
+          <li class="btnHome">
+            <img src="./public/icons/home.png" alt="iconoHome" />
+            <p>OverView</p>
+          </li>
+          <li class="btnHabit">
+            <i class="fa-regular fa-calendar-check"></i>
+            <p>Habitos</p>
+          </li>
+          <li class="btnGoal">
+            <i class="fa-solid fa-bullseye"></i>
+            <p>Metas</p>
+          </li>
+          <li class="btnProgreso">
+            <i class="fa-solid fa-arrow-trend-up"></i>
+            <p>Progreso</p>
+          </li>
+        </ul>
+        <div class="ajustes">
+          <div class="Settings">
+            <i class="fa-solid fa-gear"></i>
+            <p>Settings</p>
+          </div>
+        </div>
+      </nav>
+      <main class="contenido">
+        <header class="headerMenu"></header>
+        <section class="overView"></section>
+      </main>
+    </div>
+    <script
+      src="./src/assets/healthy-habits-app/js/main.js"
+      type="module"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  background: #101113;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+button {
+  font-family: "Inter", sans-serif;
+}
+
+.app {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 15% auto;
+}
+
+/*Menu main*/
+.menuBar {
+  position: relative;
+  border-right: 1.5px solid rgb(29, 28, 28);
+  height: 100%;
+}
+
+.logoDasboard {
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: white;
+}
+.logoDasboard img {
+  width: 30px;
+  height: 30px;
+}
+#colorLogo2 {
+  color: #3abb74;
+}
+.opcionesNav {
+  list-style: none;
+  margin: 0;
+  padding: 0 20px 0 20px;
+}
+
+.opcionesNav li {
+  margin-bottom: 18px;
+  padding: 10px;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: 10% auto;
+  align-items: center;
+  gap: 15px;
+  transition: 0.2s linear;
+  cursor: pointer;
+}
+.opcionesNav li:hover {
+  background: #2e694528;
+  box-shadow: 5px 4px 5px rgb(14, 14, 14);
+}
+.opcionesNav p {
+  color: #cfcfcf;
+  font-size: 14px;
+}
+.opcionesNav img {
+  height: 20px;
+  width: 20px;
+}
+.opcionesNav i {
+  color: #707070;
+  font-size: 18px;
+}
+/*succes btns */
+.btnHome {
+}
+
+/*====*/
+.ajustes {
+  margin-top: 40vh;
+  padding: 0 20px 0 20px;
+}
+.Settings {
+  padding: 0 10px 0 10px;
+  display: flex;
+  border-radius: 10px;
+  gap: 9px;
+  align-items: center;
+  transition: 0.2s linear;
+}
+.Settings i {
+  color: #707070;
+  font-size: 18px;
+}
+
+.Settings p {
+  font-size: 14px;
+  color: #cfcfcf;
+}
+.Settings img {
+  height: 20px;
+  width: 20px;
+}
+.contenido {
+  position: relative;
+  height: 100%;
+}
+
+.headerMenu {
+  height: 10%;
+  border-bottom: 1.5px solid rgb(29, 28, 28);
+}
+
+.overView {
+  position: relative;
+  height: 90%;
+  background: #05060e;
+}
